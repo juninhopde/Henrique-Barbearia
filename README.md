@@ -43,6 +43,6 @@ Depois de publicar, cadastre a URL no campo "Site" do Perfil da Empresa.
 
 ## Pendências
 
-- Confirmar os preços dos serviços (apenas o corte de R$ 25 de segunda a quinta está confirmado pelo cliente).
+- Promoção do corte (R$ 25, de segunda a sábado, até dezembro): ao vencer, remover a tarja "Promoção até dezembro" e o preço riscado do card "Corte", trocar `data-preco="25"` por `data-preco="35"`, e apagar a faixa dourada rolante e as menções a R$ 25 na meta description.
 - Confirmar o @ do Instagram — hoje o perfil é `henrique_barbeershop`.
 - Adicionar fotos de cortes prontos, quando houver, para uma galeria.

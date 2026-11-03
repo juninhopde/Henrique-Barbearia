@@ -273,6 +273,9 @@ footer .col{max-width:300px}
 footer h4{font-family:"Alfa Slab One",serif;font-weight:400;color:var(--creme);font-size:16px;margin:0 0 10px}
 footer p{color:var(--apagado);font-size:15px;margin:0 0 6px}
 .creditos{border-top:1px solid var(--linha);margin-top:34px;padding-top:18px;color:var(--apagado);font-size:13px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.assinatura{max-width:none;margin:14px 0 0;text-align:center;font-size:11px;letter-spacing:.02em;color:var(--apagado);opacity:.8}
+.assinatura a{color:var(--ouro);opacity:.9;transition:opacity .2s ease,color .2s ease}
+.assinatura a:hover,.assinatura a:focus-visible{opacity:1;color:var(--ouro-claro)}
 
 /* ---------- flutuantes ---------- */
 .flutua{position:fixed;right:18px;bottom:18px;z-index:70;display:flex;flex-direction:column;gap:11px}
@@ -307,3 +310,5 @@ footer p{color:var(--apagado);font-size:15px;margin:0 0 6px}
   .reveal,.sobe{opacity:1 !important;transform:none !important}
   html{scroll-behavior:auto}
 }
+
+@media(max-width:600px){footer{padding-bottom:132px}}
